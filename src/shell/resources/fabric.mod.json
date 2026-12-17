@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cninc",
+  "version": "1.0.1",
+  "name": "增量世界",
+  "description": "双手交替欧拉狂锤 + 方块果冻弹跳与残血渐红 + 实体金币吸取 + 5格饰品快捷栏 + 3分钟轮换饰品商店与小铁傀儡！支持自定义分层增量世界与 F9/ModMenu 统一配置。",
+  "authors": ["没钱买面包のcn"],
+  "license": "MIT",
+  "icon": "assets/cninc/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cninc.shell.IncShellMod"],
+    "client": ["com.cninc.shell.IncShellMod"],
+    "modmenu": ["com.cninc.shell.IncModMenuIntegration"]
+  },
+  "mixins": [
+    "cninc.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
