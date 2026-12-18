@@ -2,7 +2,7 @@ import json
 import os
 from PIL import Image, ImageDraw
 
-RES_ROOT = r"E:\cursorProject\mc-cn-incremental\src\shell\resources\assets\cninc"
+RES_ROOT = r"src\shell\resources\assets\cninc"
 ITEM_TEX_DIR = os.path.join(RES_ROOT, "textures", "item")
 GUI_TEX_DIR = os.path.join(RES_ROOT, "textures", "gui")
 ITEM_MODEL_DIR = os.path.join(RES_ROOT, "models", "item")

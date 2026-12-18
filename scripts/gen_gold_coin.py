@@ -1,7 +1,7 @@
 import os
 from PIL import Image, ImageDraw
 
-OUT_PATH = r"E:\cursorProject\mc-cn-incremental\src\shell\resources\assets\cninc\textures\item\gold_coin.png"
+OUT_PATH = r"src\shell\resources\assets\cninc\textures\item\gold_coin.png"
 os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
 
 

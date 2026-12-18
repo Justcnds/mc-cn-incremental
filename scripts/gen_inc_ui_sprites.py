@@ -1,7 +1,7 @@
 import os
 from PIL import Image, ImageDraw
 
-OUT_DIR = r"E:\cursorProject\mc-cn-incremental\src\shell\resources\assets\cninc\textures\gui"
+OUT_DIR = r"src\shell\resources\assets\cninc\textures\gui"
 os.makedirs(OUT_DIR, exist_ok=True)
 
 

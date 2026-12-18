@@ -1,7 +1,7 @@
 import os
 from PIL import Image
 
-OUT_ICON = r"E:\cursorProject\mc-cn-incremental\src\shell\resources\assets\cninc\icon.png"
+OUT_ICON = r"src\shell\resources\assets\cninc\icon.png"
 os.makedirs(os.path.dirname(OUT_ICON), exist_ok=True)
 
 

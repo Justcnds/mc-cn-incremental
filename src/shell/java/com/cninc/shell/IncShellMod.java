@@ -266,7 +266,7 @@ public class IncShellMod implements ModInitializer, ClientModInitializer {
     }
 
     private static Path resolveHotJarPath() {
-        Path dev = Path.of("E:\\cursorProject\\mc-cn-incremental\\build\\libs\\mc-cn-incremental-hot.jar");
+        Path dev = Path.of("build\\libs\\mc-cn-incremental-hot.jar");
         if (Files.isRegularFile(dev)) return dev;
         Path cfgDir = FabricLoader.getInstance().getConfigDir().resolve("cninc");
         Path staged = cfgDir.resolve("hot.jar");
